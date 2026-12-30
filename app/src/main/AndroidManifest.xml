@@ -26,9 +26,14 @@
 
         <activity android:name="com.winlator.MainActivity"
             android:theme="@style/AppThemeDark"
-            android:exported="true"
+            android:exported="false"
             android:screenOrientation="sensor"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|density|navigation">
+        </activity>
+
+        <activity android:name="com.winlator.SannyActivity"
+            android:theme="@style/AppThemeDark"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
